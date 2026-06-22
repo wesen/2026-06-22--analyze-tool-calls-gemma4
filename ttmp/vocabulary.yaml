@@ -5,6 +5,12 @@ topics:
       description: Backend services
     - slug: websocket
       description: WebSocket lifecycle & events
+    - slug: go-minitrace
+      description: go-minitrace transcript analysis tooling
+    - slug: tool-calls
+      description: Agent tool-calling behavior analysis
+    - slug: transcript-analysis
+      description: Analysis of agent session transcripts
 docTypes:
     - slug: design-doc
       description: Structured rationale and architecture notes

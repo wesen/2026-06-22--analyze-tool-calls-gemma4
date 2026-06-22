@@ -1,0 +1,19 @@
+# Generated HTML reports (built by scripts/build-reports.py) — not committed.
+/report.html
+/report-*.html
+/reports/
+
+# Generated minitrace archives + per-session analysis outputs.
+/analysis/
+
+# Per-session report-data/report-stats JSON and the rendered copy in ticket scripts.
+ttmp/2026/06/22/TOOL-CALLS-GEMMA4--analyze-tool-calling-behavior-of-pi-transcript-gpt-5-5-2026-05-01/scripts/outputs/
+ttmp/2026/06/22/TOOL-CALLS-GEMMA4--analyze-tool-calling-behavior-of-pi-transcript-gpt-5-5-2026-05-01/scripts/report-data.json
+ttmp/2026/06/22/TOOL-CALLS-GEMMA4--analyze-tool-calling-behavior-of-pi-transcript-gpt-5-5-2026-05-01/scripts/report-stats.json
+ttmp/2026/06/22/TOOL-CALLS-GEMMA4--analyze-tool-calling-behavior-of-pi-transcript-gpt-5-5-2026-05-01/scripts/report.html
+
+# Browser verification screenshots.
+/*.png
+
+# Playwright MCP cache.
+/.playwright-mcp/
